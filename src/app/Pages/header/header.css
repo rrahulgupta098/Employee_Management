@@ -1,0 +1,24 @@
+.sidebar {
+  width: 200px;
+  transition: width 0.3s ease;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 60px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link i {
+  width: 20px;
+}
+
+main {
+  background: #f8f9fa;
+  min-height: 100vh;
+}

@@ -1,0 +1,4 @@
+body { background:#f6f7fb; padding:24px; font-family: system-ui; }
+.card { border-radius:12px; }
+.small-muted { color:#6c757d; font-size:.9rem; }
+.table-actions i { cursor:pointer; margin-right:.5rem; }

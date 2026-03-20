@@ -1,0 +1,44 @@
+export class EmployeeModel {
+
+  employeeId: number;
+  name: string;
+  contactNo: string;
+  email: string;
+  city: string;
+  pincode: string;
+  altContactNo: string;
+  address: string;
+  designationId: number;
+  createdDate?: Date;
+  modifiedDate?: Date;
+  role: string;
+
+  constructor(
+    employeeId: number,
+    name: string,
+    contactNo: string,
+    email: string,
+    city: string,
+    pincode: string,
+    altContactNo: string,
+    address: string,
+    designationId: number,
+    createdDate?: Date,
+    modifiedDate?: Date,
+    role: string = ''
+  ) {
+    this.employeeId = employeeId;
+    this.name = name;
+    this.contactNo = contactNo;
+    this.email = email;
+    this.city = city;
+    this.pincode = pincode;
+    this.altContactNo = altContactNo;
+    this.address = address;
+    this.designationId = designationId;
+    this.createdDate = createdDate;
+    this.modifiedDate = modifiedDate;
+    this.role = role;
+  }
+
+}

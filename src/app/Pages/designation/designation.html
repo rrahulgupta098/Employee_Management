@@ -1,0 +1,128 @@
+<p>Designation</p>
+
+<div class="container mt-4">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4 class="mb-3">Manage Designation</h4>
+
+<form class="row g-3">
+
+<div class="col-md-4">
+
+<label class="form-label">Department</label>
+
+<select class="form-control"
+[(ngModel)]="designationObj.departmentId"
+name="departmentId">
+
+<option value="">Select Department</option>
+
+<option *ngFor="let dept of departmentList"
+[value]="dept.departmentId">
+
+{{dept.departmentName}}
+
+</option>
+
+</select>
+
+</div>
+
+<div class="col-md-4">
+
+<label class="form-label">Designation Name</label>
+
+<input type="text"
+class="form-control"
+[(ngModel)]="designationObj.designationName"
+name="designationName"
+placeholder="Enter Designation Name">
+
+</div>
+
+<div class="col-md-4 d-flex align-items-end">
+
+<button class="btn btn-primary me-2"
+type="button"
+(click)="saveDesignation()">
+
+{{designationObj.designationId==0?'Save':'Update'}}
+
+</button>
+
+<button class="btn btn-secondary"
+type="button"
+(click)="resetForm()">
+
+Reset
+
+</button>
+
+</div>
+
+</form>
+
+<div class="table-responsive mt-4">
+
+<table class="table table-bordered">
+
+<thead class="table-dark">
+
+<tr>
+<th>#</th>
+<th>Department</th>
+<th>Designation</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr *ngFor="let item of designationList; let i=index">
+
+<td>{{i+1}}</td>
+
+<td>{{item.departmentName || item.departmentId}}</td>
+
+<td>{{item.designationName || item.designationId}}</td>
+
+<td>
+
+<button class="btn btn-sm btn-warning me-2"
+(click)="editDesignation(item)">
+
+Edit
+
+</button>
+
+<button class="btn btn-sm btn-danger"
+(click)="deleteDesignation(item.designationId)">
+
+Delete
+
+</button>
+
+</td>
+
+</tr>
+
+<tr *ngIf="designationList.length===0">
+  <td colspan="4" class="text-center text-muted">No designations found</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div> 
+
